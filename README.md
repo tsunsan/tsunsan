@@ -10,7 +10,8 @@
 </p>
 
 <p align="center">
-  Hello there! I’m <b>Milton Fabe</b>. I'm a software developer obsessed with building cool stuff and learning new tech. I’m a firm believer that if it isn't broken, I probably haven't tinkered with it enough yet.
+  Hello there! I’m <b>tsunsan</b> (Milton Fabe). I'm a software developer obsessed with building cool stuff and learning new tech. <br />
+  I’m a firm believer that if <b>it isn't broken</b>, I probably <b>haven't tinkered with it enough</b> yet.
 </p>
 
 <p align="center">
