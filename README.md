@@ -1,16 +1,19 @@
-<h3 align="center">Hi, I'm tsunsan 👋</h3>
+<h3 align="center">Hi, I'm Milton Fabe 👋</h3>
 
 <p align="center">
-   <a href="https://www.linkedin.com/in/milton-fabe/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/milton-fabe/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.kaggle.com/tsunsan">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
   </a>
   <a href="mailto:miltonjunsel@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge" alt="email" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
 <p align="center">
-  Hello there! I’m <b>tsunsan</b> (Milton Fabe). I'm a software developer obsessed with building cool stuff and learning new tech. <br />
+  Hello there! I’m <b>Milton Fabe</b> (<code>@tsunsan</code>). I'm a software developer obsessed with building cool stuff and learning new tech. <br />
   I’m a firm believer that if <b>it isn't broken</b>, I probably <b>haven't tinkered with it enough</b> yet.
 </p>
 
@@ -24,14 +27,16 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="python" />
   <img src="https://img.shields.io/badge/Ruby-CC342D?style=flat&logo=ruby&logoColor=white" alt="ruby" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=000" alt="javascript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="typescript" />
 </p>
 
-<h4 align="center">Machine Learning</h4>
+<h4 align="center">Machine Learning & Data</h4>
 <p align="center">
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="numpy" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" alt="tensorflow" />
+  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white" alt="kaggle" />
 </p>
 
 <h4 align="center">Tools</h4>
